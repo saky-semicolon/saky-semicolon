@@ -15,7 +15,6 @@
 <a href="https://linkedin.com/in/saky-semicolon"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=58A6FF" alt="LinkedIn"/></a>
 <a href="https://orcid.org/0009-0003-2046-7177"><img src="https://img.shields.io/badge/ORCID-0D1117?style=for-the-badge&logo=orcid&logoColor=A6CE39" alt="ORCID"/></a>
 <a href="https://www.researchgate.net/profile/S-M-Asiful-Islam-Saky"><img src="https://img.shields.io/badge/ResearchGate-0D1117?style=for-the-badge&logo=researchgate&logoColor=00CCBB" alt="ResearchGate"/></a>
-<a href="mailto:saky.aiu22@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=58A6FF" alt="Email"/></a>
 
 </div>
 
