@@ -402,8 +402,6 @@ Developing research-driven software, reproducible machine learning frameworks, o
 
 <div align="center">
 
-<!-- <img width="49%" src="https://github-readme-stats.vercel.app/api?username=saky-semicolon&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&ring_color=58A6FF&include_all_commits=true" alt="GitHub Statistics"/> -->
-
 <img width="49%" src="https://streak-stats.demolab.com?user=saky-semicolon&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" alt="GitHub Streak"/>
 
 <br/>
@@ -415,8 +413,6 @@ Developing research-driven software, reproducible machine learning frameworks, o
 <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=saky-semicolon&theme=github_dark" alt="Repository Languages"/>
 
 <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=saky-semicolon&theme=github_dark" alt="Commit Languages"/>
-
-<!-- <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=saky-semicolon&theme=github_dark&utcOffset=8" alt="Productive Time"/> -->
 
 </div>
 
@@ -439,6 +435,15 @@ Developing research-driven software, reproducible machine learning frameworks, o
 <i>An idea never truly ends; it evolves.</i>
 
 <br/>
+
+<div align="center">
+
+<img src="https://img.shields.io/github/stars/saky-semicolon?affiliations=OWNER&style=for-the-badge&logo=github&label=Total%20Stars&color=EAB308&labelColor=0D1117" alt="Total Stars"/>
+
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github-star-counter.workers.dev%2Fuser%2Fsaky-semicolon&query=%24.forks&label=Total%20Forks&style=for-the-badge&logo=github&color=2563EB&labelColor=0D1117" alt="Total Forks"/>
+
+</div>
+
 
 <a href="https://github.com/saky-semicolon">
 <img src="https://komarev.com/ghpvc/?username=saky-semicolon&label=Profile%20Views&color=0891B2&style=flat-square" alt="Profile Views"/>
