@@ -37,13 +37,9 @@ I am a **Doctoral Researcher and AI/ML Engineer** pursuing a direct-entry PhD in
 ## Achievements & Impact
 
 <div align="center">
-
 <i>Academic distinction, scientific discovery, engineering innovation, and open-source contributions.</i>
-
-<br/><br/>
-
-<img width="100%" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1200&color=22D3EE&center=true&vCenter=true&width=1000&height=40&lines=Academic+Excellence+%26+Scientific+Discovery;Engineering+Innovation+%26+Practical+Impact;Open+Knowledge+%26+Scholarly+Contributions" alt="Achievements and Impact"/>
-
+<br/>
+<img width="100%" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1200&color=22D3EE&center=true&vCenter=true&width=1000&height=28&lines=Academic+Excellence+%26+Scientific+Discovery;Engineering+Innovation+%26+Practical+Impact;Open+Knowledge+%26+Scholarly+Contributions" alt="Achievements and Impact"/>
 </div>
 
 <table width="100%">
@@ -53,30 +49,20 @@ I am a **Doctoral Researcher and AI/ML Engineer** pursuing a direct-entry PhD in
 
 <td width="25%" align="center" valign="top">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:92400E,100:FACC15&height=7&section=header" alt="Gold Accent"/>
-
-<br/><br/>
-
-<img width="75" src="https://img.icons8.com/fluency/96/graduation-cap.png" alt="Academic Excellence"/>
-
-<h3>Academic Excellence</h3>
-
-<i>Education · Distinction · Recognition</i>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/PhD-Direct%20Entry-CA8A04?style=flat-square&labelColor=422006" alt="Direct Entry PhD"/>
-
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:92400E,100:FACC15&height=4&section=header" alt="Gold Accent"/>
 <br/>
-
+<img width="48" src="https://img.icons8.com/fluency/96/graduation-cap.png" alt="Academic Excellence"/>
+<br/>
+<b>Academic Excellence</b>
+<br/>
+<sub>Education · Distinction · Recognition</sub>
+<br/>
+<img src="https://img.shields.io/badge/PhD-Direct%20Entry-CA8A04?style=flat-square&labelColor=422006" alt="Direct Entry PhD"/>
+<br/>
 <img src="https://img.shields.io/badge/Honours-First%20Class-CA8A04?style=flat-square&labelColor=422006" alt="First Class Honours"/>
-
-<br/><br/>
 
 <details>
 <summary><b>Explore Achievements</b></summary>
-
-<br/>
 
 - Direct-Entry PhD in Engineering
 - Bachelor of Computer Science (Honours)
@@ -87,9 +73,7 @@ I am a **Doctoral Researcher and AI/ML Engineer** pursuing a direct-entry PhD in
 
 </details>
 
-<br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:92400E,100:FACC15&height=4&section=footer" alt="Gold Accent"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:92400E,100:FACC15&height=3&section=footer" alt="Gold Accent"/>
 
 </td>
 
@@ -97,30 +81,20 @@ I am a **Doctoral Researcher and AI/ML Engineer** pursuing a direct-entry PhD in
 
 <td width="25%" align="center" valign="top">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:155E75,100:22D3EE&height=7&section=header" alt="Turquoise Accent"/>
-
-<br/><br/>
-
-<img width="75" src="https://img.icons8.com/fluency/96/microscope.png" alt="Research and Discovery"/>
-
-<h3>Research & Discovery</h3>
-
-<i>Science · Intelligence · Discovery</i>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Publications-WoS%20Q1-0891B2?style=flat-square&labelColor=083344" alt="Q1 Publications"/>
-
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:155E75,100:22D3EE&height=4&section=header" alt="Turquoise Accent"/>
 <br/>
-
+<img width="48" src="https://img.icons8.com/fluency/96/microscope.png" alt="Research and Discovery"/>
+<br/>
+<b>Research & Discovery</b>
+<br/>
+<sub>Science · Intelligence · Discovery</sub>
+<br/>
+<img src="https://img.shields.io/badge/Publications-WoS%20Q1-0891B2?style=flat-square&labelColor=083344" alt="Q1 Publications"/>
+<br/>
 <img src="https://img.shields.io/badge/Conferences-International-0891B2?style=flat-square&labelColor=083344" alt="International Conferences"/>
-
-<br/><br/>
 
 <details>
 <summary><b>Explore Research</b></summary>
-
-<br/>
 
 - Web of Science Q1 Journal Publications
 - International Conference Presentations
@@ -135,9 +109,7 @@ I am a **Doctoral Researcher and AI/ML Engineer** pursuing a direct-entry PhD in
 
 </details>
 
-<br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:155E75,100:22D3EE&height=4&section=footer" alt="Turquoise Accent"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:155E75,100:22D3EE&height=3&section=footer" alt="Turquoise Accent"/>
 
 </td>
 
@@ -145,30 +117,20 @@ I am a **Doctoral Researcher and AI/ML Engineer** pursuing a direct-entry PhD in
 
 <td width="25%" align="center" valign="top">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:9F1239,100:FB7185&height=7&section=header" alt="Crimson Rose Accent"/>
-
-<br/><br/>
-
-<img width="75" src="https://img.icons8.com/fluency/96/artificial-intelligence.png" alt="Engineering and Innovation"/>
-
-<h3>Engineering & Innovation</h3>
-
-<i>Research · Development · Production</i>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/AI-Applied%20Engineering-E11D48?style=flat-square&labelColor=4C0519" alt="Applied AI Engineering"/>
-
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:9F1239,100:FB7185&height=4&section=header" alt="Crimson Rose Accent"/>
 <br/>
-
+<img width="48" src="https://img.icons8.com/fluency/96/artificial-intelligence.png" alt="Engineering and Innovation"/>
+<br/>
+<b>Engineering & Innovation</b>
+<br/>
+<sub>Research · Development · Production</sub>
+<br/>
+<img src="https://img.shields.io/badge/AI-Applied%20Engineering-E11D48?style=flat-square&labelColor=4C0519" alt="Applied AI Engineering"/>
+<br/>
 <img src="https://img.shields.io/badge/Systems-Production%20AI-E11D48?style=flat-square&labelColor=4C0519" alt="Production AI"/>
-
-<br/><br/>
 
 <details>
 <summary><b>Explore Engineering</b></summary>
-
-<br/>
 
 - Production-Oriented AI Systems
 - Retrieval-Augmented Generation
@@ -183,9 +145,7 @@ I am a **Doctoral Researcher and AI/ML Engineer** pursuing a direct-entry PhD in
 
 </details>
 
-<br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:9F1239,100:FB7185&height=4&section=footer" alt="Crimson Rose Accent"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:9F1239,100:FB7185&height=3&section=footer" alt="Crimson Rose Accent"/>
 
 </td>
 
@@ -193,30 +153,20 @@ I am a **Doctoral Researcher and AI/ML Engineer** pursuing a direct-entry PhD in
 
 <td width="25%" align="center" valign="top">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:3730A3,100:818CF8&height=7&section=header" alt="Indigo Accent"/>
-
-<br/><br/>
-
-<img width="75" src="https://img.icons8.com/fluency/96/conference-call.png" alt="Scholarly and Open Source"/>
-
-<h3>Scholarly & Open Source</h3>
-
-<i>Knowledge · Community · Collaboration</i>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Reviewer-Q1%20Journals-4F46E5?style=flat-square&labelColor=1E1B4B" alt="Q1 Journal Reviewer"/>
-
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:3730A3,100:818CF8&height=4&section=header" alt="Indigo Accent"/>
 <br/>
-
+<img width="48" src="https://img.icons8.com/fluency/96/conference-call.png" alt="Scholarly and Open Source"/>
+<br/>
+<b>Scholarly & Open Source</b>
+<br/>
+<sub>Knowledge · Community · Collaboration</sub>
+<br/>
+<img src="https://img.shields.io/badge/Reviewer-Q1%20Journals-4F46E5?style=flat-square&labelColor=1E1B4B" alt="Q1 Journal Reviewer"/>
+<br/>
 <img src="https://img.shields.io/badge/Community-Open%20Source-4F46E5?style=flat-square&labelColor=1E1B4B" alt="Open Source"/>
-
-<br/><br/>
 
 <details>
 <summary><b>Explore Contributions</b></summary>
-
-<br/>
 
 - Scientific Journal Peer Review
 - AI/ML Research Collaboration
@@ -234,34 +184,24 @@ I am a **Doctoral Researcher and AI/ML Engineer** pursuing a direct-entry PhD in
 
 </details>
 
-<br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:3730A3,100:818CF8&height=4&section=footer" alt="Indigo Accent"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:3730A3,100:818CF8&height=3&section=footer" alt="Indigo Accent"/>
 
 </td>
 
 </tr>
 </table>
 
-<br/>
-
 <div align="center">
-
 <img src="https://img.shields.io/badge/Academic%20Distinction-CA8A04?style=flat-square"/>
 <img src="https://img.shields.io/badge/Scientific%20Discovery-0891B2?style=flat-square"/>
 <img src="https://img.shields.io/badge/Engineering%20Innovation-E11D48?style=flat-square"/>
 <img src="https://img.shields.io/badge/Open%20Knowledge-4F46E5?style=flat-square"/>
-
-<br/><br/>
-
+<br/>
 <a href="https://saky.dev">
 <img src="https://img.shields.io/badge/Explore%20My%20Professional%20Portfolio-312E81?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Professional Portfolio"/>
 </a>
-
-<br/><br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:CA8A04,33:0891B2,66:E11D48,100:4F46E5&height=4&section=footer" alt="Achievements and Impact Gradient"/>
-
+<br/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:CA8A04,33:0891B2,66:E11D48,100:4F46E5&height=3&section=footer" alt="Achievements and Impact Gradient"/>
 </div>
 
 <!-- ==================== RESEARCH INTERESTS ==================== -->
@@ -321,199 +261,50 @@ My doctoral research investigates evidence-grounded multimodal reasoning for exp
 
 </details>
 
+
 <!-- ==================== RESEARCH TO PRODUCTION ==================== -->
 
 ## Research to Production
 
 <div align="center">
 
-<i>From scientific discovery to reliable, scalable, and production-ready AI systems.</i>
+<i>From scientific discovery to real-world impact.</i>
 
-<br/><br/>
+<img width="100%" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=800&color=38BDF8&center=true&vCenter=true&width=900&height=32&lines=Scientific+Discovery+%E2%86%92+Real-World+Impact;Research+Intelligence+%E2%86%92+Engineering+Excellence;Reliable+AI+%E2%86%92+Production-Grade+Systems" alt="Research to Production"/>
 
-<img width="100%" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=1000&height=45&lines=Discover+%E2%86%92+Develop+%E2%86%92+Validate+%E2%86%92+Deliver;Scientific+Research+%E2%86%92+Real-World+Impact;Building+Reliable+and+Trustworthy+AI+Systems" alt="Research to Production Animation"/>
-
-<br/>
-
-<img src="https://img.shields.io/badge/Scientific%20Research-2563EB?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/AI%2FML%20Engineering-7C3AED?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Trustworthy%20AI-059669?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Production%20Systems-EA580C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/01_DISCOVER-2563EB?style=for-the-badge&logo=googlescholar&logoColor=white"/>
+&nbsp;→&nbsp;
+<img src="https://img.shields.io/badge/02_DEVELOP-9333EA?style=for-the-badge&logo=pytorch&logoColor=white"/>
+&nbsp;→&nbsp;
+<img src="https://img.shields.io/badge/03_VALIDATE-059669?style=for-the-badge&logo=checkmarx&logoColor=white"/>
+&nbsp;→&nbsp;
+<img src="https://img.shields.io/badge/04_DELIVER-EA580C?style=for-the-badge&logo=docker&logoColor=white"/>
 
 </div>
 
-<br/>
-
-<table width="100%">
-<tr>
-
-<!-- STAGE 01: DISCOVER -->
-
-<td width="25%" align="center" valign="top">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:172554,100:2563EB&height=7&section=header" alt="Blue Accent"/>
-
-<br/><br/>
-
-<img width="75" src="https://img.icons8.com/fluency/96/microscope.png" alt="Scientific Research"/>
-
-<h3>01. Discover</h3>
-
-<img src="https://img.shields.io/badge/Research%20%26%20Innovation-2563EB?style=flat-square" alt="Research and Innovation"/>
-
-<br/><br/>
-
-Scientific Discovery
-
-Problem Formulation
-
-Methodological Innovation
-
-Literature Analysis
-
-<br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:172554,100:2563EB&height=4&section=footer" alt="Blue Accent"/>
-
-</td>
-
-<!-- STAGE 02: DEVELOP -->
-
-<td width="25%" align="center" valign="top">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:3B0764,100:9333EA&height=7&section=header" alt="Purple Accent"/>
-
-<br/><br/>
-
-<img width="75" src="https://img.icons8.com/fluency/96/artificial-intelligence.png" alt="AI Development"/>
-
-<h3>02. Develop</h3>
-
-<img src="https://img.shields.io/badge/AI%2FML%20Development-7C3AED?style=flat-square" alt="AI Development"/>
-
-<br/><br/>
-
-Data Engineering
-
-Model Architecture
-
-Experimental Design
-
-Model Optimization
-
-<br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:3B0764,100:9333EA&height=4&section=footer" alt="Purple Accent"/>
-
-</td>
-
-<!-- STAGE 03: VALIDATE -->
-
-<td width="25%" align="center" valign="top">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:064E3B,100:10B981&height=7&section=header" alt="Green Accent"/>
-
-<br/><br/>
-
-<img width="75" src="https://img.icons8.com/fluency/96/security-checked.png" alt="Trustworthy AI"/>
-
-<h3>03. Validate</h3>
-
-<img src="https://img.shields.io/badge/Trustworthy%20AI-059669?style=flat-square" alt="Trustworthy AI"/>
-
-<br/><br/>
-
-Robustness Evaluation
-
-Uncertainty & Calibration
-
-Explainability
-
-External Validation
-
-<br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:064E3B,100:10B981&height=4&section=footer" alt="Green Accent"/>
-
-</td>
-
-<!-- STAGE 04: DELIVER -->
-
-<td width="25%" align="center" valign="top">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:7C2D12,100:F97316&height=7&section=header" alt="Orange Accent"/>
-
-<br/><br/>
-
-<img width="75" src="https://img.icons8.com/fluency/96/rocket.png" alt="Production Engineering"/>
-
-<h3>04. Deliver</h3>
-
-<img src="https://img.shields.io/badge/Production%20Engineering-EA580C?style=flat-square" alt="Production Engineering"/>
-
-<br/><br/>
-
-System Architecture
-
-API & Microservices
-
-Deployment & MLOps
-
-Continuous Improvement
-
-<br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:7C2D12,100:F97316&height=4&section=footer" alt="Orange Accent"/>
-
-</td>
-
-</tr>
-</table>
-
-<br/>
-
-<div align="center">
-
-<table width="100%">
-<tr>
-<td width="22%" align="center">
-<img width="100%" src="https://img.shields.io/badge/DISCOVER-2563EB?style=for-the-badge" alt="Discover"/>
-</td>
-<td width="4%" align="center"><b>→</b></td>
-<td width="22%" align="center">
-<img width="100%" src="https://img.shields.io/badge/DEVELOP-7C3AED?style=for-the-badge" alt="Develop"/>
-</td>
-<td width="4%" align="center"><b>→</b></td>
-<td width="22%" align="center">
-<img width="100%" src="https://img.shields.io/badge/VALIDATE-059669?style=for-the-badge" alt="Validate"/>
-</td>
-<td width="4%" align="center"><b>→</b></td>
-<td width="22%" align="center">
-<img width="100%" src="https://img.shields.io/badge/DELIVER-EA580C?style=for-the-badge" alt="Deliver"/>
-</td>
-</tr>
-</table>
-
-<sub>Continuous feedback · Scientific rigor · Reproducibility · Reliability · Iterative improvement</sub>
-
-</div>
-
-<br/>
+<details>
+<summary><b>Explore Research & Engineering Workflow</b></summary>
+
+- 🔵 **Discover** — Scientific inquiry, hypothesis formulation, methodological innovation.
+- 🟣 **Develop** — Multimodal architectures, controlled experimentation, computational optimization.
+- 🟢 **Validate** — Robustness, uncertainty quantification, calibration, explainability.
+- 🟠 **Deliver** — Scalable architecture, model serving, MLOps, continuous improvement.
+
+</details>
 
 <div align="center">
 
 <img src="https://img.shields.io/badge/Scientific%20Rigor-2563EB?style=flat-square"/>
-<img src="https://img.shields.io/badge/Reproducibility-7C3AED?style=flat-square"/>
+<img src="https://img.shields.io/badge/Reproducibility-9333EA?style=flat-square"/>
 <img src="https://img.shields.io/badge/Reliability-059669?style=flat-square"/>
 <img src="https://img.shields.io/badge/Explainability-0891B2?style=flat-square"/>
 <img src="https://img.shields.io/badge/Scalability-EA580C?style=flat-square"/>
 <img src="https://img.shields.io/badge/Responsible%20AI-DB2777?style=flat-square"/>
 
-<br/><br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:2563EB,33:7C3AED,66:059669,100:EA580C&height=4&section=footer" alt="Research to Production Gradient"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:2563EB,33:9333EA,66:059669,100:EA580C&height=4&section=footer" alt="Gradient"/>
 
 </div>
+
 
 <!-- ==================== PROFESSIONAL JOURNEY ==================== -->
 
@@ -635,20 +426,27 @@ Developing research-driven software, reproducible machine learning frameworks, o
 
 <div align="center">
 
-<h2>saky semicolon;</h2>
+<a href="https://saky.dev">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=3000&pause=2000&color=58A6FF&center=true&vCenter=true&repeat=false&width=600&height=45&lines=saky+semicolon%3B" alt="saky semicolon;"/>
+</a>
 
-<h4>Curiosity. Intelligence. Innovation.</h4>
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2500&pause=800&color=22D3EE&center=true&vCenter=true&width=600&height=30&lines=Curiosity.;Intelligence.;Innovation.;Curiosity.+Intelligence.+Innovation." alt="Core Values"/>
+
+<br/>
 
 <i>An idea never truly ends; it evolves.</i>
 
-<br/><br/>
+<br/>
 
-<img src="https://komarev.com/ghpvc/?username=saky-semicolon&label=Profile%20Views&color=2563eb&style=flat-square" alt="Profile Views"/>
+<a href="https://github.com/saky-semicolon">
+<img src="https://komarev.com/ghpvc/?username=saky-semicolon&label=Profile%20Views&color=0891B2&style=flat-square" alt="Profile Views"/>
+</a>
+<a href="https://github.com/saky-semicolon?tab=followers">
+<img src="https://img.shields.io/github/followers/saky-semicolon?label=Followers&style=flat-square&color=7C3AED&labelColor=0D1117&logo=github" alt="GitHub Followers"/>
+</a>
 
-<img src="https://img.shields.io/github/followers/saky-semicolon?label=Followers&style=flat-square&color=2563EB&labelColor=0D1117" alt="GitHub Followers"/>
-
-<br/><br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:172554,100:2563EB&height=120&section=footer" alt="Footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,25:172554,50:2563EB,75:7C3AED,100:0891B2&height=75&section=footer" alt="Saky Semicolon Footer"/>
 
 </div>
